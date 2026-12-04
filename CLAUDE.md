@@ -29,23 +29,27 @@ Spouští se automaticky každé ráno přes GitHub Actions.
 Postup jednoho běhu (`node hlidac.js`):
 
 1. Úklid: smaže z `results.json` a `raw-items.json` záznamy starší než `MAX_AGE_DAYS` (7 dní).
-2. Pro každý řádek `searches.txt` (`kategorie;URL`, kategorie `bundy`, `merino` a `upozornit`) spustí Apify actor
-   `epicscrapers/vinted-search-scraper` (země `cz`, max 5 položek na hledání, `includeDetails` zapnuto).
+2. Hledání z `searches.txt` (`kategorie;URL`, kategorie `bundy`, `merino` a `upozornit`) se spouštějí **po kategoriích**:
+   jeden běh Apify actoru `epicscrapers/vinted-search-scraper` na kategorii (víc odkazů najednou, země `cz`), seznam
+   **bez podrobností** (`includeDetails` vypnuto). Max nabídek na hledání: `MAX_ITEMS_EVALUATED` = 5 (bundy, merino),
+   `MAX_ITEMS_ALERT` = 2 (upozornit), obě konstanty nahoře v `hlidac.js`.
 3. Přeskočí nabídky, které už jsou v `seen.json`.
-4. Předem vyřadí: velikost jinou než L / 40, stav horší než „Velmi dobrý“ (podle `status_id`, ne podle textu –
+4. Předem vyřadí (už ze seznamu bez podrobností, který má značku, velikost i `status_id`): velikost jinou než L / 40, stav horší než „Velmi dobrý“ (podle `status_id`, ne podle textu –
    Apify posílá popisky francouzsky), u bund jinou značku než Haglöfs a Salewa.
-5. Zbylé nabídky pošle do Claude API (popis, max 5 fotek, pokyny z `kriteria.md`) jako structured output (JSON podle schématu).
+5. Jen když po předvyřazení něco zbylo, spustí se druhý, menší běh actoru téže kategorie **s podrobnostmi** (popis, všechny fotky,
+   materiál; actor neumí detail podle odkazu na nabídku). Zbylé nabídky pošle do Claude API (popis, max 5 fotek, pokyny z `kriteria.md`) jako structured output (JSON podle schématu).
 6. `pravidla.js` zkontroluje navržený verdikt a případně ho **sníží** (nikdy nezvýší); poměr ceny počítá kód.
 7. Uloží do `results.json`, vygeneruje `index.html`, zapíše `last-run.json`.
-8. Pošle upozornění přes ntfy (`ntfy.js`): o nových nabídkách z kategorie `upozornit` a o nových s verdiktem KOUPIT
+8. Na konci vypíše náklady Apify (starty, nabídky, podrobnosti; odhad z ceníku a skutečná cena, pokud ji Apify vrátí).
+9. Pošle upozornění přes ntfy (`ntfy.js`): o nových nabídkách z kategorie `upozornit` a o nových s verdiktem KOUPIT
    (jedna nabídka = jedna zpráva, víc = jedna souhrnná).
 
 Kategorie **`upozornit`** (např. knihy): nabídky se NEHODNOTÍ Claudem a neplatí pro ně předvyřazení; ukládají se
 zjednodušeně (název, cena, odkaz, fotka) a stránka je ukazuje nahoře v sekci „Objevilo se!“ (všechny ze 7 dní, nové
-se štítkem). V `searches.txt` jde za `upozornit` dvojtečka a štítek (`upozornit:Knihy;URL`): podle něj se nabídky
-seskupí na stránce (nadpisy skupin, „Ostatní“ dole) i v souhrnné ntfy zprávě; řádek bez štítku jde do „Ostatní“.
-Karty v „Objevilo se!“ jdou skrýt stejně jako ostatní (tlačítko „Skrýt“, ukládá se v prohlížeči); prázdná skupina
-i celá sekce se při skrytí všeho schová.
+se štítkem NOVÉ). Je to **jeden společný seznam bez skupin**: actor při společném běhu neřekne, z kterého hledání
+nabídka pochází, proto se štítky z `searches.txt` (`upozornit:Knihy;URL`) nepoužívají (lze je v souboru nechat jako
+poznámku, kód je ignoruje).
+Karty v „Objevilo se!“ jdou skrýt stejně jako ostatní (tlačítko „Skrýt“, ukládá se v prohlížeči); celá sekce se při skrytí všeho schová.
 
 ## Soubory
 
@@ -119,7 +123,7 @@ Lokálně: `node hlidac.js` (celý běh, stojí peníze), `node stranka.js` (jen
 - **Plánování workflow:** osm spuštění denně (přes noc i ráno) s `timezone: "Europe/Prague"` a kontrolou podle
   `last-run.json` (úspěšný běh v posledních 16 hodinách → plánovaný běh se přeskočí); zpožděný běh se nezahodí
   a dva běhy za den se neprovedou.
-- **Kategorie `upozornit`** se štítky (`upozornit:Štítek;URL`), sekce „Objevilo se!“, tlačítko „Skrýt“ i u těchto
+- **Kategorie `upozornit`**, sekce „Objevilo se!“, tlačítko „Skrýt“ i u těchto
   karet, upozornění přes ntfy (funguje, ověřeno ostrým během i na telefonu uživatelky).
 - **Ikona stránky** (lupa na #007782): SVG, PNG 32/180/192/512 a `manifest.webmanifest` ve složce `ikony/`, odkazy
   jsou v `<head>` šablony, workflow je nahrává na web. Na živém webu ověřeno (všechny soubory vrací HTTP 200).
@@ -127,6 +131,11 @@ Lokálně: `node hlidac.js` (celý běh, stojí peníze), `node stranka.js` (jen
   drží v mezipaměti, takže se může ukazovat stará.
 
 ## Známé drobnosti
+
+- **Apify, úspora (22. 11. 2026):** Free plán (5 $/měsíc) došel, protože se actor spouštěl 19× denně (platí se start) a s detaily.
+  Nově 3 běhy denně + druhý běh s podrobnostmi jen pro bundy/merino, když je co hodnotit. Odhad ≈ 3,6–4,8 $/měsíc
+  (1 běh denně). **Neověřeno na skutečných datech** (Apify bylo zablokované): ověřit, že (a) druhý běh na Free plánu opravdu
+  vrátí `description` (README tvrdí, že na Free se `includeDetails` ignoruje), (b) Apify vrací `usageTotalUsd`.
 
 - GitHub hlásí, že akce `checkout@v4`, `setup-node@v4` a `upload-artifact@v4` běží přes Node 20 (nově vynuceno Node 24);
   nevadí, později zvýšit verze akcí. Podobně hlásí přesun `ubuntu-latest` na novější systém.
