@@ -133,9 +133,11 @@ Lokálně: `node hlidac.js` (celý běh, stojí peníze), `node stranka.js` (jen
 ## Známé drobnosti
 
 - **Apify, úspora (22. 11. 2026):** Free plán (5 $/měsíc) došel, protože se actor spouštěl 19× denně (platí se start) a s detaily.
-  Nově 3 běhy denně + druhý běh s podrobnostmi jen pro bundy/merino, když je co hodnotit. Odhad ≈ 3,6–4,8 $/měsíc
-  (1 běh denně). **Neověřeno na skutečných datech** (Apify bylo zablokované): ověřit, že (a) druhý běh na Free plánu opravdu
-  vrátí `description` (README tvrdí, že na Free se `includeDetails` ignoruje), (b) Apify vrací `usageTotalUsd`.
+  Nově 3 běhy denně + druhý běh s podrobnostmi jen pro bundy/merino, když je co hodnotit (stáhne celé hledání kategorie,
+  nejen nové nabídky). Odhad ≈ 3,0–4,3 $/měsíc (1 běh denně, podrobnosti na Free zdarma). **Neověřeno na skutečných
+  datech**: ověřit, že (a) druhý běh na Free plánu opravdu vrátí `description` (README tvrdí, že na Free se
+  `includeDetails` ignoruje), (b) Apify vrací `usageTotalUsd`.
+- **Workflow je od 4. 12. 2026 vypnuté** (kredit Apify došel). Zapnout: `gh workflow enable hlidac.yml`.
 
 - GitHub hlásí, že akce `checkout@v4`, `setup-node@v4` a `upload-artifact@v4` běží přes Node 20 (nově vynuceno Node 24);
   nevadí, později zvýšit verze akcí. Podobně hlásí přesun `ubuntu-latest` na novější systém.
