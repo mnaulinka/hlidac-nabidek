@@ -588,7 +588,7 @@
       // Skupiny podle štítku z searches.txt: podle abecedy, „Ostatní“ (bez štítku) úplně dole.
       const OSTATNI = "Ostatní";
       serazene.forEach((n) => {
-        const nazev = OSTATNI;                            // všechny nabídky jsou v jednom seznamu (štítky se nepoužívají)
+        const nazev = n.stitek || OSTATNI;
         if (!skupinyObjevilo[nazev]) {
           skupinyObjevilo[nazev] = { nazev, nadpis: el("h3", "objevilo-nadpis"), seznam: el("div", "seznam") };
         }
@@ -602,7 +602,7 @@
           hlavni.append(s.nadpis, s.seznam);          // text nadpisu (s počtem) doplní aktualizujObjevilo()
         });
       serazene.forEach((n) => {
-        const kontejner = skupinyObjevilo[OSTATNI].seznam;
+        const kontejner = skupinyObjevilo[n.stitek || OSTATNI].seznam;
         const prvek = document.getElementById("sablona-karty").content.firstElementChild.cloneNode(true);
         if (nove.has(n.id)) {
           prvek.classList.add("nova");
@@ -624,7 +624,7 @@
           aktualizuj();
         });
         kontejner.append(prvek);
-        kartyObjevilo.push({ prvek, nabidka: n, skupina: skupinyObjevilo[OSTATNI] });
+        kartyObjevilo.push({ prvek, nabidka: n, skupina: skupinyObjevilo[n.stitek || OSTATNI] });
       });
     }
 
@@ -640,8 +640,8 @@
       let celkem = 0, novych = 0;
       Object.values(skupinyObjevilo).forEach((s) => {
         const viditelne = kartyObjevilo.filter((k) => k.skupina === s && !k.prvek.hidden);
-        s.nadpis.hidden = true;                                       // jeden společný seznam, nadpis skupiny se nezobrazuje
-        s.seznam.hidden = viditelne.length === 0;                     // prázdný seznam zmizí
+        s.nadpis.textContent = `${s.nazev} (${viditelne.length})`;
+        s.nadpis.hidden = s.seznam.hidden = viditelne.length === 0;   // prázdná skupina zmizí
         celkem += viditelne.length;
         novych += viditelne.filter((k) => noveObjevilo.has(k.nabidka.id)).length;
       });

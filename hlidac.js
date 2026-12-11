@@ -22,9 +22,8 @@ const ACTOR = "epicscrapers/vinted-search-scraper";
 // Max nabídek na jedno hledání (hledání jsou řazená od nejnovějších). Počty se mění jen tady.
 const MAX_ITEMS_EVALUATED = 5; // bundy a merino (hodnotí Claude)
 const MAX_ITEMS_ALERT = 2; // „upozornit“ (jen se zobrazí a pošle upozornění)
-// Ceník Apify actoru pro plán Free (USD): start běhu, jedna nabídka, jedna podrobnost (na Free se podrobnosti neúčtují).
-// Slouží jen pro odhad nákladů na konci běhu.
-const APIFY_PRICES = { start: 0.01, nabidka: 0.0015, podrobnost: 0 };
+// Ceník Apify actoru (USD): start běhu, jedna nabídka, jedna podrobnost. Slouží jen pro odhad nákladů na konci běhu.
+const APIFY_PRICES = { start: 0.00005, nabidka: 0.0015, podrobnost: 0.0015 };
 const MAX_PHOTOS = 5; // max fotek poslaných Claudovi
 // Který model hodnotí kterou kategorii – ZMĚNA MODELU SE DĚLÁ TADY (a jen tady).
 const MODEL_BY_CATEGORY = {
@@ -177,11 +176,11 @@ function computePriceRatio(item, cenaNove) {
 // Spotřeba Apify za tento běh hlidac.js (každé volání actoru se zapíše sem a na konci se vypíše souhrn).
 const apifyUsage = { starty: 0, nabidky: 0, podrobnosti: 0, skutecneUsd: 0, skutecneChybi: false };
 
-// Spustí actor JEDNOU pro víc odkazů najednou (startUrls). maxProducts platí na každý odkaz zvlášť.
+// Spustí actor pro jedno hledání (jeden odkaz ze searches.txt) a vrátí nabídky.
 // withDetails = true stáhne i popis a všechny fotky (to stojí navíc), proto se zapíná jen když je to potřeba.
-async function fetchItems(apify, urls, maxProducts, withDetails) {
+async function fetchItems(apify, url, maxProducts, withDetails) {
   const run = await apify.actor(ACTOR).call({
-    startUrls: urls.map((url) => ({ url })),
+    startUrls: [{ url }],
     country: "cz",
     maxProducts,
     includeDetails: withDetails,
@@ -196,7 +195,7 @@ async function fetchItems(apify, urls, maxProducts, withDetails) {
   return items;
 }
 
-// Výpis nákladů Apify: odhad z ceníku (plán Free) a, když ho Apify vrátilo, skutečná cena běhů.
+// Výpis nákladů Apify: odhad z ceníku a, když ho Apify vrátilo, skutečná cena běhů.
 function printApifyCost() {
   const u = apifyUsage;
   const odhad = u.starty * APIFY_PRICES.start + u.nabidky * APIFY_PRICES.nabidka + u.podrobnosti * APIFY_PRICES.podrobnost;
@@ -396,10 +395,11 @@ async function evaluate(claude, criteria, item, category, options = {}) {
 }
 
 // Zjednodušený záznam pro kategorii „upozornit“: bez hodnocení, jen to, co se ukazuje na stránce a v upozornění.
-function makeAlertRecord(item, behId) {
+function makeAlertRecord(item, behId, label) {
   return {
     id: String(item.id),
     kategorie: ALERT_CATEGORY,
+    stitek: label || "", // štítek z searches.txt (např. "Knihy"); prázdný = skupina „Ostatní“
     nazev: item.title,
     url: item.url,
     cena_celkem: item.total_item_price ? `${item.total_item_price.amount} ${item.total_item_price.currency_code}` : null,
@@ -471,17 +471,14 @@ async function main() {
   const koupit = []; // nové nabídky s konečným verdiktem KOUPIT (pošle se o nich ntfy)
 
   try {
-    // Hledání se spouštějí po kategoriích: jeden běh actoru na kategorii (víc odkazů najednou, platí se jen jeden start).
-    const searches = readSearches();
-    const categories = [...new Set(searches.map((x) => x.category))];
+    // Každé hledání má vlastní běh actoru, takže u každé nabídky víme přesně kategorii i štítek.
     const handled = new Set(); // ID nabídek zpracovaných v tomto běhu (kdyby se objevily ve dvou hledáních)
-    for (const category of categories) {
-      const urls = searches.filter((x) => x.category === category).map((x) => x.url);
+    for (const search of readSearches()) {
+      const { category, url, label } = search;
       const isAlert = category === ALERT_CATEGORY;
-      console.log(`
-=== Kategorie: ${category} (${urls.length} hledání v jednom běhu) ===`);
+      console.log(`\n=== Hledání: ${category}${label ? ` (${label})` : ""} ===`);
       // 1) Seznam nabídek BEZ podrobností (levné). Obsahuje značku, velikost, stav, cenu i fotky.
-      const items = await fetchItems(apify, urls, isAlert ? MAX_ITEMS_ALERT : MAX_ITEMS_EVALUATED, false);
+      const items = await fetchItems(apify, url, isAlert ? MAX_ITEMS_ALERT : MAX_ITEMS_EVALUATED, false);
       run.nalezeno += items.length;
       // Surová data ukládáme jen u nabídek, které jsme ještě neviděli.
       saveRawItems(category, items.filter((item) => !seen.has(String(item.id))));
@@ -498,7 +495,7 @@ async function main() {
 
         // Kategorie „upozornit“: žádné předvyřazení ani hodnocení Claudem, jen uložit a upozornit.
         if (isAlert) {
-          const record = makeAlertRecord(item, run.id);
+          const record = makeAlertRecord(item, run.id, label);
           results.push(record);
           objevilo.push(record);
           run.nove++;
@@ -519,11 +516,13 @@ async function main() {
         toEvaluate.push(item);
       }
 
-      // 2) Podrobnosti (popis, všechny fotky, materiál) jen když je co hodnotit: druhý, menší běh.
-      //    Actor neumí stáhnout detail podle odkazu na nabídku, proto se hledání spustí znovu s podrobnostmi.
+      // 2) Podrobnosti (popis, všechny fotky, materiál) jen když je co hodnotit: druhý běh stejného hledání.
+      //    Actor neumí stáhnout detail podle odkazu na nabídku. Hledání je ale řazené od nejnovějších, proto
+      //    stačí stáhnout jen začátek seznamu: po poslední novou nabídku, kterou chceme hodnotit.
       if (toEvaluate.length > 0) {
-        console.log(`Stahuji podrobnosti (nových k hodnocení: ${toEvaluate.length}).`);
-        const detailed = await fetchItems(apify, urls, MAX_ITEMS_EVALUATED, true);
+        const count = items.indexOf(toEvaluate[toEvaluate.length - 1]) + 1;
+        console.log(`Stahuji podrobnosti (nových k hodnocení: ${toEvaluate.length}, nabídek v běhu: ${count}).`);
+        const detailed = await fetchItems(apify, url, count, true);
         const byId = new Map(detailed.map((d) => [String(d.id), d]));
         toEvaluate = toEvaluate.map((item) => {
           const d = byId.get(String(item.id));

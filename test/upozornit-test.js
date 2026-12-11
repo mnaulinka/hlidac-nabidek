@@ -23,7 +23,7 @@ assert.strictEqual(buildNotification([], []), null);
 
 // 2) Jedna nabídka -> samostatná zpráva s odkazem na Vinted
 const jedna = buildNotification([k1], []);
-assert.strictEqual(jedna.title, "Objevilo se!");
+assert.strictEqual(jedna.title, "Objevilo se: Knihy");
 assert.strictEqual(buildNotification([k4], []).title, "Objevilo se!");
 assert.ok(jedna.message.includes("Harry Potter – kniha – 150 Kč"));
 assert.strictEqual(jedna.click, k1.url);
@@ -33,12 +33,13 @@ assert.strictEqual(jednaKoupit.title, "KOUPIT");
 // 3) Víc nabídek (i z obou skupin) -> jedna souhrnná zpráva
 const souhrn = buildNotification([k1, k2], [bunda]);
 assert.ok(souhrn.title.includes("3 nových"));
-assert.ok(souhrn.message.includes("OBJEVILO SE (2)") && souhrn.message.includes("KOUPIT (1)"));
+assert.ok(souhrn.message.includes("KNIHY (2)") && souhrn.message.includes("KOUPIT (1)"));
 assert.ok(souhrn.message.includes(k2.url) && souhrn.message.includes(bunda.url));
 
-// 3b) Všechny nabídky v jednom seznamu bez skupin
+// 3b) Seskupení podle štítku
 const skup = buildNotification([k1, k3, k2, k4], []);
-assert.ok(skup.message.includes("OBJEVILO SE (4)"));
+assert.ok(skup.message.includes("KNIHY (2)") && skup.message.includes("BOTY (1)") && skup.message.includes("OSTATNÍ (1)"));
+assert.ok(!skup.message.includes("OBJEVILO SE"));
 
 // 4) Hodně nabídek -> zpráva se vejde do limitu ntfy
 const mnoho = Array.from({ length: 80 }, (_, i) => kniha(String(i), "Kniha číslo " + i + " s dlouhým názvem", "100.00 CZK"));
