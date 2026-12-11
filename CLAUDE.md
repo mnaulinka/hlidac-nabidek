@@ -133,17 +133,16 @@ Lokálně: `node hlidac.js` (celý běh, stojí peníze), `node stranka.js` (jen
 
 ## Známé drobnosti
 
-- **Apify, náklady (prosinec 2026):** nové ceny: start actoru 0,00005 $, nabídka 1,50 $/1000, podrobnosti 1,50 $/1000.
-  Starty jsou zanedbatelné, proto má každé hledání vlastní běh. Odhad (1 běh denně, 14 hledání bez bund) ≈ 1,6–2,5 $
-  z 5 $ měsíčně, s bundami ≈ 1,8–3,1 $. **Neověřeno na skutečných datech**: že běh s podrobnostmi na Free plánu opravdu
-  vrátí `description` a že Apify vrací `usageTotalUsd`.
-- **Workflow je od 4. 12. 2026 vypnuté** (kredit Apify došel). Zapnout: `gh workflow enable hlidac.yml`.
-
+- **Apify, náklady (ceny od prosince 2026):** start actoru 0,00005 $, nabídka 1,50 $/1000, podrobnosti 1,50 $/1000.
+  Starty jsou zanedbatelné, proto má každé hledání vlastní běh. Odhad (1 běh denně, 14 hledání) ≈ 1,6–2,5 $ z 5 $ měsíčně.
+- **Ověřeno ostrým během 11. 12. 2026:** workflow prošlo (16 startů, 38 nabídek, 10 s podrobnostmi, odhad ≈ 0,07 $),
+  podrobnosti se stáhly i na Free plánu, upozornění přes ntfy odešlo. Řádek „skutečně účtováno“ (`usageTotalUsd`) ukázal
+  jen ≈ 0,0007 $, zřejmě obsahuje jen starty; **skutečnou útratu ověřovat v konzoli Apify**.
+- **Hledání bund je záměrně odebrané** ze `searches.txt` (bunda je vyřešená). Podpora kategorie `bundy` v kódu zůstává,
+  stačí řádek vrátit.
 - GitHub hlásí, že akce `checkout@v4`, `setup-node@v4` a `upload-artifact@v4` běží přes Node 20 (nově vynuceno Node 24);
   nevadí, později zvýšit verze akcí. Podobně hlásí přesun `ubuntu-latest` na novější systém.
-- **Apify:** uživatelka upozornila, že od 13. 11. 2026 jsou relevantní náklady za Apify – před dalším spouštěním ověřit
-  stav kreditu a tarifu v konzoli Apify (jeden běh dvou hledání je zhruba pár centů) a nastavit měsíční limity
-  v Apify i Anthropic.
+- **Apify a Anthropic:** nastavit měsíční limity útraty v obou konzolích (zatím neověřeno, že jsou nastavené).
 - Plánované běhy GitHub po 60 dnech bez aktivity v repozitáři vypne (pošle upozornění e-mailem).
 - Lokální `raw-items.json` není v repozitáři, takže `prehodnoceni.js` v Actions nefunguje; je to nástroj pro lokální práci.
 - `results-v1.json` a další starší výsledky jsou jen lokálně (`.gitignore`).
