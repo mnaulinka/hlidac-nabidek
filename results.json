@@ -768,5 +768,692 @@
     "foto": "https://images1.vinted.net/tc/06_00c1e_eQj8M6MKHrtxp393aufV7qsN/9ecf932e.webp?s=9166d012714f317a421f141a7515acbd8efef450",
     "beh_id": "2026-12-11T09:36:59.309Z",
     "hodnoceno": "2026-12-11T09:40:46.217Z"
+  },
+  {
+    "id": "11182882379",
+    "kategorie": "merino",
+    "nazev": "40% angora,30% lana pura",
+    "url": "https://www.vinted.cz/items/11182882379-40-angora30-lana-pura",
+    "cena_celkem": "309.86 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "ZVÁŽIT",
+    "verdikt": "NEKUPOVAT",
+    "upraveno_kodem": [
+      {
+        "pravidlo": "merino_prirodna_vlakna",
+        "z": "ZVÁŽIT",
+        "na": "NEKUPOVAT",
+        "poznamka": "Přírodní vlákna 70 % < 80 %."
+      }
+    ],
+    "duvody": [
+      "Složení je uvedeno jen částečně: angora 40 % a vlna 30 %, zbylých 30 % neuvedeno, takže nelze ověřit limit 80 % přírodních vláken.",
+      "Hlavní složkou je angora, merino není uvedeno jako složka, přestože je v kategorii merino.",
+      "Stáří nelze ze fotek ani popisu určit a popis prodávajícího je bez konkrétních informací, stav na fotkách ale působí dobře."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "Na štítku ani v inzerátu není sezóna ani rok výroby. Střih a provedení nasvědčují spíše staršímu kusu, ale to nelze spolehlivě určit."
+      },
+      "cena_nove": {
+        "od_kc": 600,
+        "do_kc": 1500,
+        "jistota": "nejisté",
+        "z_ceho": "Značka Angora je neznámá a model nelze dohledat, proto je rozmezí široké. Odhad vychází jen z obecné ceny podobných pletených triček z angory a vlny.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 309.86,
+          "pri_dolni_mezi_pct": 52,
+          "pri_horni_mezi_pct": 21
+        }
+      },
+      "izolace_material": "Angora 40 %, vlna lana pura 30 %, zbylých 30 % neuvedeno. Merino výslovně není uvedeno jako složka, pouze v tagu materiálu. Pletené tričko s krajkovou výšivkou výstřihu, velikost na štítku GR: XL, inzerát uvádí L.",
+      "stav_podle_fotek": "Na fotkách vypadá čistě, bez viditelných děr a skvrn. Na rukávech a boku je patrné mírné ochlupení nebo drobné žmolky, typické pro angoru. Výstřih a krajka jsou v pořádku. Stav odpovídá spíše velmi dobrému než nové.",
+      "chybejici_fotky": [
+        "Detail štítku se složením v čitelné podobě (zbylých 30 %)",
+        "Detailní fotka manžet rukávů a spodního lemu",
+        "Detail podpaží"
+      ],
+      "prodavajici": "Uživatelka mary832008, hodnocení 5/5, 1030 recenzí, nízké riziko. Popis je pouze slovo „Impecabil“ bez konkrétních informací o stáří, koupi ani stavu.",
+      "otazky_na_prodavajiciho": [
+        "Jaké je přesné složení, zejména zbylých 30 %, a je v něm merino?",
+        "Z jaké sezóny kus pochází a kdy byl koupen?",
+        "Jsou na rukávech nebo boku žmolky nebo pilling, případně lze poslat detail?",
+        "Jaké jsou přesné rozměry (šířka v prsou, délka)?"
+      ],
+      "prirodna_vlakna_pct": 70
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 9819,
+      "output_tokens": 2206,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/06_02022_K8RzQUCjWKAGt6BNn9q57Ldw/f800/a9c6ae8b.webp?s=be5754dbbf6588bcbb1fe6884220a8facfd05951",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:03:10.482Z"
+  },
+  {
+    "id": "11182268249",
+    "kategorie": "merino",
+    "nazev": "Outdoor  & Essential, L, 75% merino",
+    "url": "https://www.vinted.cz/items/11182268249-outdoor-essential-l-75-merino",
+    "cena_celkem": "367.56 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "NEKUPOVAT",
+    "verdikt": "NEKUPOVAT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Přírodní vlákna (merino) tvoří jen 75 %, což je pod požadovaným minimem 80 %.",
+      "Inzerát uvádí značku Deerhunter, ale na štítku i na vyšité logu je Outdoor & Essentials, takže údaje v inzerátu nesedí.",
+      "Stav je na fotkách v pořádku a velikost L odpovídá, ale kvůli složení kus nesplňuje kritéria."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "Na štítku není datum výroby ani sezóna, model Alpine Merino Baselayer LS nelze spolehlivě datovat."
+      },
+      "cena_nove": {
+        "od_kc": 300,
+        "do_kc": 600,
+        "jistota": "nejisté",
+        "z_ceho": "Odhad podle běžné ceny podobných merino termo triček v prodejních řetězcích; přesnou aktuální cenu modelu neznám.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 367.56,
+          "pri_dolni_mezi_pct": 123,
+          "pri_horni_mezi_pct": 61
+        }
+      },
+      "izolace_material": "Triko bez izolace. Složení podle štítku: 75 % merino (Merinowolle), 25 % polyester. Typ: termoprádlo (baselayer), palcové otvory v manžetách.",
+      "stav_podle_fotek": "Na fotkách nejsou vidět díry, žmolky ani výrazná prošoupání, manžety a švy vypadají dobře. Rozpor: prodávající uvádí značku Deerhunter, ale štítek i logo jsou Outdoor & Essentials.",
+      "chybejici_fotky": [
+        "Detail podpaží a lemu u pasu (kvůli molím a prošoupání)",
+        "Detail loktů a zadní strany v protisvětle (drobné díry od molů)"
+      ],
+      "prodavajici": "Uživatelka laura1916189, hodnocení 4.9/5 a 447 recenzí, takže riziko je nízké. Problém je nesoulad značky v inzerátu se štítkem.",
+      "otazky_na_prodavajiciho": [
+        "Jaká je skutečná značka? Inzerát uvádí Deerhunter, štítek Outdoor & Essentials.",
+        "Můžete poslat detailní fotku podpaží, lemu a loktů, případně zadní strany v protisvětle kvůli molím?",
+        "Kdy a jak často byl kus nošen?"
+      ],
+      "prirodna_vlakna_pct": 75
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 10203,
+      "output_tokens": 1990,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/03_013b5_a5govzbXBBgBnwJKHwUoxCeS/f800/2dd63e21.webp?s=202c031ffd0f6c3f25e3f5658005b14278689cbe",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:03:22.393Z"
+  },
+  {
+    "id": "11180225567",
+    "kategorie": "merino",
+    "nazev": "Komplet bielizny termicznej Kari Traa,  merino",
+    "url": "https://www.vinted.cz/items/11180225567-komplet-bielizny-termicznej-kari-traa-merino",
+    "cena_celkem": "1649.28 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "NEKUPOVAT",
+    "verdikt": "NEKUPOVAT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Přírodní vlákna tvoří jen cca 60 % (vlna), zbytek je modal, který se za přírodní vlákno nepočítá, takže nesplňuje limit 80 %.",
+      "Štítek uvádí XL/TG, nabídka je v L a prodávající sám píše, že bude sedět na L, velikost tedy není jistě ověřená.",
+      "Složení uvedeno jen jako \"wool\", ne jako merino, a chybí gramáž i fotky problémových míst."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "Na fotkách ani ve štítku není datum výroby ani sezóna; model s norským vzorem je dlouhodobě vyráběn."
+      },
+      "cena_nove": {
+        "od_kc": 2500,
+        "do_kc": 3500,
+        "jistota": "nejisté",
+        "z_ceho": "Odhad orientační podle běžné ceny merino setů značky Kari Traa v dané kategorii; přesnou aktuální cenu neznám.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 1649.28,
+          "pri_dolni_mezi_pct": 66,
+          "pri_horni_mezi_pct": 47
+        }
+      },
+      "izolace_material": "Neizolováno (termo prádlo). Štítek: hlavní látka 60 % vlna (wool), 40 % modal. Gramáž neuvedena. Označení merino jen v názvu inzerátu, ne ve štítku.",
+      "stav_podle_fotek": "Na fotkách nejsou patrné díry, žmolky ani zplstění, povrch vypadá čistě. Materiál působí dobře, ale detailní fotky podpaží a spodní části kalhot chybí. Prodávající uvádí velmi dobrý stav, což fotky zhruba potvrzují.",
+      "chybejici_fotky": [
+        "Detail podpaží trička",
+        "Detail kolen a zadní části kalhot",
+        "Detail manžet a pasu kalhot",
+        "Fotka s měřítkem nebo rozměry (šířka hrudníku, délka rukávu)"
+      ],
+      "prodavajici": "agamil2020, hodnocení 5/5, 443 recenzí. Velký počet recenzí a vysoké hodnocení snižují riziko; popis je ale stručný a v polštině.",
+      "otazky_na_prodavajiciho": [
+        "Je materiál 100 % merino, nebo jde o směs vlny a modalu? Proč je v štítku jen 'wool'?",
+        "Jaká je gramáž (g/m²) setu?",
+        "Můžete poslat rozměry (obvod hrudníku, délka rukávu, délka nohavic) oproti tabulce Kari Traa pro L?",
+        "Jde o set z roku nebo sezóny? Je na štítku výrobní datum?",
+        "Můžete doplnit fotky podpaží, kolen a zadní části kalhot?"
+      ],
+      "prirodna_vlakna_pct": 60
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 10018,
+      "output_tokens": 1910,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/02_01bd4_Zx3anQ2zfc4UA6KzmNSkuGQT/f800/af0c030c.webp?s=65dccea83c54019770543e695e15a3a8d1ab1f7c",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:03:33.159Z"
+  },
+  {
+    "id": "11179731347",
+    "kategorie": "merino",
+    "nazev": "kari traa wełniana bluzka termoaktywna norweski wzór l",
+    "url": "https://www.vinted.cz/items/11179731347-kari-traa-welniana-bluzka-termoaktywna-norweski-wzor-l",
+    "cena_celkem": "711.29 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "ZVÁŽIT",
+    "verdikt": "ZVÁŽIT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Složení není potvrzeno: popis mluví jen o vlně, na štítku je vidět jen nápis Merino a černé boční panely mohou být jiný materiál, takže nelze ověřit 80% podíl přírodních vláken.",
+      "Na fotkách chybí detail podpaží a záda, kde se merino nejčastěji ošoupává nebo kde jsou díry od molů.",
+      "Stav na dostupných fotkách vypadá dobře a prodávající má hodnocení 5/5 a 269 recenzí, což je pozitivní."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze přesně určit, pravděpodobně 3–10 let",
+        "od_let": 3,
+        "do_let": 10,
+        "jistota": "nejisté",
+        "z_ceho": "Štítek má starší grafiku loga a v popisu není uveden rok ani kolekce. U merino triček se stáří nehodnotí přísně, ale nelze ho spolehlivě odhadnout."
+      },
+      "cena_nove": {
+        "od_kc": 1200,
+        "do_kc": 2500,
+        "jistota": "nejisté",
+        "z_ceho": "Model nelze přesně identifikovat, takže odhad vychází z běžné ceny merino termo triček této značky. Cena nové věci tak nemůže být hlavním důvodem verdiktu.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 711.29,
+          "pri_dolni_mezi_pct": 59,
+          "pri_horni_mezi_pct": 28
+        }
+      },
+      "izolace_material": "Materiál: merino (podle popisu 'wełniana' a štítku Merino). Přesné složení a podíl vláken neuvedeno. Boční panely tmavé barvy, materiál neuveden.",
+      "stav_podle_fotek": "Na fotkách nejsou vidět zřetelné díry, žmolky ani zplstění. Límec, knoflíky a manžety vypadají dobře. Stav odpovídá označení Velmi dobrý, ale kontrola podpaží a zad není možná.",
+      "chybejici_fotky": [
+        "Detail podpaží (pachy)",
+        "Záda a spodní lem",
+        "Detail bočních tmavých panelů ve světle proti světlu (kvůli molům)",
+        "Kompletní štítek se složením"
+      ],
+      "prodavajici": "Prodávající cxxcccccccc, hodnocení 5/5, 269 recenzí, země CZ. Vysoký počet recenzí je dobrý signál, ale popis je spíše šablonovitý a bez konkrétních údajů o složení.",
+      "otazky_na_prodavajiciho": [
+        "Jaké je přesné složení (% merina, polyamid, elastan) včetně bočních panelů?",
+        "Můžete poslat detailní foto podpaží a zad?",
+        "Nejsou na látce žádné díry od molů nebo zplstění?",
+        "Z jaké kolekce nebo roku model je?"
+      ],
+      "prirodna_vlakna_pct": null
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 9956,
+      "output_tokens": 2008,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/05_021c0_8pRL3DPNUBw2xvPfrcLJnBSy/f800/d860071d.webp?s=23b6fb76446fea7060a3bf5aa69752216c4cc56d",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:03:44.682Z"
+  },
+  {
+    "id": "10681057090",
+    "kategorie": "merino",
+    "nazev": "Koszulka termoaktywna/ T-shirt Claire Woman 100% wełna rozmiar 3 (L / 40), błękitny melanż",
+    "url": "https://www.vinted.cz/items/10681057090-koszulka-termoaktywna-t-shirt-claire-woman-100-welna-rozmiar-3-l-40-blekitny-melanz",
+    "cena_celkem": "338.43 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "KOUPIT",
+    "verdikt": "ZVÁŽIT",
+    "upraveno_kodem": [
+      {
+        "pravidlo": "cena_nejista",
+        "z": "KOUPIT",
+        "na": "ZVÁŽIT",
+        "poznamka": "Jistota odhadu ceny nové je „nejisté“, KOUPIT není možné."
+      }
+    ],
+    "duvody": [
+      "Materiál je podle popisu i štítku 100% merino, což splňuje požadavek na přírodní vlákna.",
+      "Stav je označen jako velmi dobrý a fotky neukazují viditelné díry, žmolky ani prošoupání.",
+      "Prodávající má hodnocení 5/5 a téměř 1000 recenzí, takže riziko je nízké."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "Tričko nemá datum výroby ani kód sezóny viditelný na fotkách; značka Claire Woman a vyšívané logo CWDK nelze spolehlivě zařadit do konkrétní kolekce."
+      },
+      "cena_nove": {
+        "od_kc": 900,
+        "do_kc": 1500,
+        "jistota": "nejisté",
+        "z_ceho": "Odhad podle běžných cen merino triček dánské značky Claire Woman; přesnou aktuální cenu modelu neznám.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 338.43,
+          "pri_dolni_mezi_pct": 38,
+          "pri_horni_mezi_pct": 23
+        }
+      },
+      "izolace_material": "Není izolace. 100% merino vlna (podle popisu i štítku). Gramáž neuvedena; tkanina působí tence.",
+      "stav_podle_fotek": "Tričko vypadá čistě, bez viditelných skvrn, děr nebo zplstění. Na fotkách nejsou patrné díry od molů, ale ty jsou často neviditelné a fotky nejsou dostatečně detailní. Materiál působí tence a pravidelně. Rozpor s popisem prodávajícího není.",
+      "chybejici_fotky": [
+        "Detail podpaží (prošoupání a díry od molů)",
+        "Detail lemu a spodní části u boků",
+        "Čitelný detail štítku se složením a gramáží",
+        "Zadní strana a detail ramen v plném světle"
+      ],
+      "prodavajici": "komu-komu, hodnocení 5/5 a 990 recenzí. Velmi dobrá důvěryhodnost, nízké riziko.",
+      "otazky_na_prodavajiciho": [
+        "Můžete poslat detailní fotku podpaží a případně zadní strany bez zkreslení?",
+        "Jaká je gramáž materiálu (g/m²)?",
+        "Z jaké kolekce nebo roku je tričko?",
+        "Byla nějaká vada, kterou jste nezachytil na fotkách, například drobné díry od molů?"
+      ],
+      "prirodna_vlakna_pct": 100
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 10044,
+      "output_tokens": 1638,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/01_01149_Zi2QHSPPHqRQQQeTVvPnmA9y/f800/576621ce.webp?s=a25325e751d2a00c5a14e25da5be3daa10e168bc",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:03:54.164Z"
+  },
+  {
+    "id": "11180686395",
+    "kategorie": "merino",
+    "nazev": "Devold merino koszulka na długi rękaw longsleeve woman L",
+    "url": "https://www.vinted.cz/items/11180686395-devold-merino-koszulka-na-dlugi-rekaw-longsleeve-woman-l",
+    "cena_celkem": "454.95 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "NEKUPOVAT",
+    "verdikt": "NEKUPOVAT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Podle štítku je vnitřní vrstva 100 % polyester, takže přírodní vlákna tvoří celkově výrazně méně než požadovaných 80 % a merino není hlavní složkou celého kusu.",
+      "Svrchní vrstva má 80 % merina, ale jen v ní; celkový podíl přírodních vláken z dostupných údajů nelze spolehlivě spočítat a je podle pravidel nedostatečný.",
+      "Stáří modelu není z fotek ani štítku čitelné a prodávající má jen 2 recenze, takže chybí jistota o historii kusu."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "Štítek neuvádí sezónu ani datum výroby; design odpovídá modelové řadě Devold Wool Blend Performance s Thermolite, přesné stáří nelze z fotek určit."
+      },
+      "cena_nove": {
+        "od_kc": 1500,
+        "do_kc": 2300,
+        "jistota": "nejisté",
+        "z_ceho": "Orientační odhad podle běžné ceny podobných merino/Thermolite zip triček značky Devold v českých obchodech; aktuální cenu nelze ověřit z fotek.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 454.95,
+          "pri_dolni_mezi_pct": 30,
+          "pri_horni_mezi_pct": 20
+        }
+      },
+      "izolace_material": "Svrchní vrstva: 80 % vlna (merino), 20 % polyamid. Vnitřní vrstva: 100 % polyester (Thermolite). Gramáž neuvedena. Zip na krku, vyrobeno v Litvě, navrženo v Norsku.",
+      "stav_podle_fotek": "Na fotkách vypadá kus čistě, bez viditelných děr, žmolků ani zplstění. Barva je rovnoměrná. Stav odpovídá velmi dobrému, detaily manžet a podpaží na fotkách chybí.",
+      "chybejici_fotky": [
+        "Detail manžet a lemu",
+        "Detail podpaží",
+        "Detail zipu",
+        "Fotka v protisvětle kvůli dírám od molů"
+      ],
+      "prodavajici": "supermariuszek23, hodnocení 5/5, pouze 2 recenze. Malý počet recenzí je riziko, ale hodnocení je dobré. Popis je stručný a obecný, bez informací o stáří a používání.",
+      "otazky_na_prodavajiciho": [
+        "Z jaké sezóny kus je nebo kdy byl koupen?",
+        "Jak často byl nošen a jak se pral?",
+        "Lze poslat fotky manžet, podpaží a zipu?",
+        "Kolik gramů na m² má materiál?"
+      ],
+      "prirodna_vlakna_pct": null
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 9960,
+      "output_tokens": 1973,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/06_00b56_De5kU4XeG5g9Nzjuvc2LcS4Z/f800/4d4dddae.webp?s=3c1a3d6d0e72dd673e57fec214935323dc844ad1",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:04:17.265Z"
+  },
+  {
+    "id": "11180366212",
+    "kategorie": "merino",
+    "nazev": "Merino koszulka damska Norheim L Dame trekking/outdoor",
+    "url": "https://www.vinted.cz/items/11180366212-merino-koszulka-damska-norheim-l-dame-trekkingoutdoor",
+    "cena_celkem": "454.95 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "NEKUPOVAT",
+    "verdikt": "NEKUPOVAT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Složení je 70 % merino a 30 % polyester, takže přírodní vlákna nedosahují minimálních 80 %.",
+      "Podle kódu AW16 na štítku je triko z podzimu/zimy 2016, tedy zhruba 9 let staré, což překračuje limit 6 let.",
+      "Prodávající uvádí skvrnu, ale na fotkách ji nelze rozeznat a detailní záběry chybí."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "AW16 (podzim/zima 2016)",
+        "od_let": 8,
+        "do_let": 10,
+        "jistota": "jisté",
+        "z_ceho": "Výrobní kód NORH-AW16-3280101 na štítku označuje kolekci podzim/zima 2016."
+      },
+      "cena_nove": {
+        "od_kc": 700,
+        "do_kc": 1000,
+        "jistota": "nejisté",
+        "z_ceho": "Orientační odhad podle značky, typu (merino zip top) a stáří modelu; přesnou aktuální cenu nemám ověřenou.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 454.95,
+          "pri_dolni_mezi_pct": 65,
+          "pri_horni_mezi_pct": 45
+        }
+      },
+      "izolace_material": "Bez izolace. Složení 70 % Merinoull (merino) a 30 % polyester; gramáž neuvedena.",
+      "stav_podle_fotek": "Na fotkách bez zjevných děr, žmolků nebo vybledlých míst, působí dobře. Skvrnu zmiňovanou v popisu ale na fotkách nelze najít. Prodávající uvádí stav Velmi dobrý, což je v souladu s fotkami.",
+      "chybejici_fotky": [
+        "Detail skvrny, o které prodávající píše",
+        "Podpaží a záběr na prošoupání",
+        "Manžety a lem",
+        "Límec a zip v detailu",
+        "Celkový záběr na dírky od molů v protisvětle"
+      ],
+      "prodavajici": "Hodnocení 5/5, pouze 2 recenze, což je málo a představuje riziko. Prodávající nabízí více věcí, ale žádný výrazný signál přeprodávače nebyl zjištěn.",
+      "otazky_na_prodavajiciho": [
+        "Kde přesně je skvrna a o jakou skvrnu jde? Můžete poslat detailní fotku?",
+        "Z jaké sezóny je triko a kdy bylo koupeno?",
+        "Můžete poslat fotky podpaží, manžet a límce?",
+        "Jaká je gramáž trika?",
+        "Jak dlouho a jak často jste ho nosila?"
+      ],
+      "prirodna_vlakna_pct": 70
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 9949,
+      "output_tokens": 1680,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/06_00a84_zoUS8BPX6oYu43D9tLsyh9QM/f800/f7f8fff2.webp?s=5726d8c51ebbccd996a0269a7770498a3510b570",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:04:26.736Z"
+  },
+  {
+    "id": "11179663091",
+    "kategorie": "merino",
+    "nazev": "T-shirt Vikafjell L merino",
+    "url": "https://www.vinted.cz/items/11179663091-t-shirt-vikafjell-l-merino",
+    "cena_celkem": "367.56 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "ZVÁŽIT",
+    "verdikt": "ZVÁŽIT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Složení není na štítku čitelné celé: merino je uvedeno, ale procento merina je zakryté a přírodní podíl tak nelze ověřit (pandex je syntetický elastan).",
+      "Prodávající i fotky ukazují zmechacení na bocích a zádech, které je sice mírné, ale u merina typické a při koupi bude spíš přibývat.",
+      "Cena a velikost L jsou v pořádku, ale chybí detailní fotky podpaží, manžet a složení, takže stav nelze spolehlivě posoudit."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "přibližně 2019–2023",
+        "od_let": 2,
+        "do_let": 6,
+        "jistota": "nejisté",
+        "z_ceho": "Kód VI20016 na štítku a design bez jasné sezóny; model nelze přesně dohledat, a proto je rozmezí široké."
+      },
+      "cena_nove": {
+        "od_kc": 1000,
+        "do_kc": 1400,
+        "jistota": "nejisté",
+        "z_ceho": "Odhad podle obvyklé ceny merino triček outdoorových značek; značka Vikafjell je v ČR málo známá, takže přesnou doporučenou cenu neznám.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 367.56,
+          "pri_dolni_mezi_pct": 37,
+          "pri_horni_mezi_pct": 26
+        }
+      },
+      "izolace_material": "Merino wool s pandexem (elastan). Procento merina na štítku je čitelné jen částečně, začíná číslicí 9. Typ izolace neuveden (triko, bez izolace).",
+      "stav_podle_fotek": "Na fotkách jsou viditelné drobné žmolky a zmechacení na bocích a zádech, odpovídá to popisu prodávajícího. Díry od molů ani větší poškození na fotkách nejsou vidět, ale zadní část má mírně bledší skvrny. Stav odpovídá spíše velmi dobrému než ‚velmi dobrému bez vad‘.",
+      "chybejici_fotky": [
+        "Detail podpaží",
+        "Detail manžet a spodního lemu",
+        "Čitelná fotka celého štítku se složením"
+      ],
+      "prodavajici": "Uživatel tysi4q, hodnocení 5/5, 4525 recenzí. Velký prodejce s hashtagy a výzvou ke kombinování nákupů, což bývá znakem většího přeprodeje; zkušenost s transakcemi je dobrá, ale historii konkrétní věci nemusí znát.",
+      "otazky_na_prodavajiciho": [
+        "Můžete vyfotit štítek se složením celý, aby byla vidět přesná procenta merina a pandexu?",
+        "Můžete přidat detailní fotku zmechacení na boku a zádech?",
+        "Můžete poslat fotky podpaží a manžet?",
+        "Kdy a kde jste triko koupil(a) a kolikrát bylo nošeno a praní v pračce?"
+      ],
+      "prirodna_vlakna_pct": null
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 10087,
+      "output_tokens": 2805,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/04_0081f_Nnj5nQ83LC88Y5Q8o65rW3pX/f800/431819b0.webp?s=e0a63e8534dbda464202a5953462bcae54f722b8",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:04:42.705Z"
+  },
+  {
+    "id": "11176845709",
+    "kategorie": "merino",
+    "nazev": "Norweska bielizna termiczna L",
+    "url": "https://www.vinted.cz/items/11176845709-norweska-bielizna-termiczna-l",
+    "cena_celkem": "396.69 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "NEKUPOVAT",
+    "verdikt": "NEKUPOVAT",
+    "upraveno_kodem": [],
+    "duvody": [
+      "Složení je 50 % merino a 50 % polyester, přírodní vlákna tedy nedosahují požadovaných minimálně 80 %.",
+      "Stav na fotkách vypadá dobře, bez zjevných děr, ale podle pravidel to materiál nezachrání.",
+      "Prodávající má velmi dobré hodnocení a hodně recenzí, takže riziko je nízké."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "U trika merino stáří nerozhoduje a na fotkách ani v popisu není žádné datum ani sezóna."
+      },
+      "cena_nove": {
+        "od_kc": 900,
+        "do_kc": 1300,
+        "jistota": "nejisté",
+        "z_ceho": "Odhad orientační pro termotriko Ullundertoy 50/50 merino a polyester, aktuální cena nebyla ověřena.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 396.69,
+          "pri_dolni_mezi_pct": 44,
+          "pri_horni_mezi_pct": 31
+        }
+      },
+      "izolace_material": "Materiál: polyester a merino; popis: 50 % merino, 50 % polyester. Značka na fotkách je Ullundertoy, v nabídce uvedena Mountain Warehouse. Gramáž neuvedena.",
+      "stav_podle_fotek": "Na fotkách bez zjevných děr a výrazného žmolkování, viditelná je jen drobná skvrnka nebo stín u spodního lemu. Rozpor s údajem Velmi dobrý nebyl zjištěn, ale složení je pro kategorii nevyhovující.",
+      "chybejici_fotky": [
+        "Detail podpaží v protisvětle (kvůli molům a prošoupání)",
+        "Detail manžet a lemu v protisvětle",
+        "Detail límce"
+      ],
+      "prodavajici": "babciam, hodnocení 4.9/5, 490 recenzí. Silné hodnocení a velký počet recenzí, bez zjevného rizika.",
+      "otazky_na_prodavajiciho": [
+        "Lze potvrdit přesné složení a gramáž?",
+        "Jsou na podpaží nebo jinde viditelné moly, prošoupání nebo zplstění?"
+      ],
+      "prirodna_vlakna_pct": 50
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 9922,
+      "output_tokens": 1736,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/01_00aac_yGUDxjMuC4czcvU4fzVXQW6Q/f800/d20483ca.webp?s=05473a26e623af853ab4e783e0811f30689f6de5",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:04:52.520Z"
+  },
+  {
+    "id": "11175587879",
+    "kategorie": "merino",
+    "nazev": "Norheim L, Śliczna bluzka koszulka wełniana, Merino Wool Wełna",
+    "url": "https://www.vinted.cz/items/11175587879-norheim-l-sliczna-bluzka-koszulka-welniana-merino-wool-welna",
+    "cena_celkem": "449.12 CZK",
+    "stav": {
+      "status_id": 2,
+      "limit_ceny_pct": 60
+    },
+    "navrzeny_verdikt": "KOUPIT",
+    "verdikt": "ZVÁŽIT",
+    "upraveno_kodem": [
+      {
+        "pravidlo": "cena_nejista",
+        "z": "KOUPIT",
+        "na": "ZVÁŽIT",
+        "poznamka": "Jistota odhadu ceny nové je „nejisté“, KOUPIT není možné."
+      }
+    ],
+    "duvody": [
+      "Podle popisu i složení je 100 % merino, takže přírodní vlákna ddosahují požadovaných 80 % a více.",
+      "Fotky nezobrazují díry, žmolky ani zplstění, stav odpovídá označení Velmi dobrý.",
+      "Prodávající má vysoké hodnocení 4.9/5 a 113 recenzí, což snižuje riziko koupě."
+    ],
+    "podrobnosti": {
+      "stari_modelu": {
+        "odhad": "nelze určit",
+        "od_let": null,
+        "do_let": null,
+        "jistota": "nejisté",
+        "z_ceho": "Na fotkách ani v popisu není sezóna ani datum výroby; model není pro dané období identifikovatelný."
+      },
+      "cena_nove": {
+        "od_kc": 700,
+        "do_kc": 1000,
+        "jistota": "nejisté",
+        "z_ceho": "Orientační odhad ceny merino triček s dlouhým rukávem značky Norheim; přesnou aktuální cenu nemám ověřenou, proto je rozmezí široké.",
+        "pomer_ceny": {
+          "cena_celkem_kc": 449.12,
+          "pri_dolni_mezi_pct": 64,
+          "pri_horni_mezi_pct": 45
+        }
+      },
+      "izolace_material": "Vlna, merino; podle popisu 100 % Merino Wool. Gramáž neuvedena.",
+      "stav_podle_fotek": "Fotky ukazují čistou, rovnoměrně zbarvenou látku bez viditelných děr, žmolků nebo zplstění. Hladký povrch a pružné lemy vypadají dobře. Prodávající zmiňuje drobné zašití na rameni, které je na fotkách těžko rozeznatelné, ale ukazuje na něj poslední fotka. Popis 'zero zmechaceń' a 'nezničená' odpovídá fotkám.",
+      "chybejici_fotky": [
+        "Detail štítku se složením a pokyny k péči",
+        "Detailní fotka místa zašití na rameni, ideálně ze zadní strany",
+        "Detail manžet a spodního lemu"
+      ],
+      "prodavajici": "oannajoanna, hodnocení 4.9/5 a 113 recenzí. Působí jako důvěryhodný soukromý prodejce bez známek přeprodeje.",
+      "otazky_na_prodavajiciho": [
+        "Jaká je gramáž (g/m²) a je to tenká nebo středně silná vrstva?",
+        "Můžete přidat rozměry (šířka v podpaží, délka)? Střih L může být u merino vrstev různý.",
+        "Je zašití na rameni stabilní, nebo se během nošení rozšiřuje?",
+        "Kdy a jak často byla trička nošena?"
+      ],
+      "prirodna_vlakna_pct": 100
+    },
+    "model": "claude-haiku-5-5",
+    "pouziti": {
+      "effort": "medium",
+      "input_tokens": 9337,
+      "output_tokens": 1661,
+      "pokusu": 1
+    },
+    "foto": "https://images1.vinted.net/t/05_0259d_bc1KGQuho79EzKd4bhA9BQWG/f800/70c285b9.webp?s=d608d8a2852471a523bbf2e04dd4e5101b1b791b",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:05:02.187Z"
+  },
+  {
+    "id": "11182314581",
+    "kategorie": "upozornit",
+    "stitek": "Abraka",
+    "nazev": "Leginy Abraka L",
+    "url": "https://www.vinted.cz/items/11182314581-leginy-abraka-l",
+    "cena_celkem": "590.32 CZK",
+    "foto": "https://images1.vinted.net/tc/03_00ae1_K63pfxP57VJjZgNLF6diHHx7/95cce23b.webp?s=e3c1c18eaf617b8f27e95ac6dd5169684ba05850",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:05:53.827Z"
+  },
+  {
+    "id": "11178107497",
+    "kategorie": "upozornit",
+    "stitek": "Šaty Seasalt Cornwoll",
+    "nazev": "Tunika granat kwiatki Seasalt Cornwall organic cotton 40",
+    "url": "https://www.vinted.cz/items/11178107497-tunika-granat-kwiatki-seasalt-cornwall-organic-cotton-40",
+    "cena_celkem": "192.78 CZK",
+    "foto": "https://images1.vinted.net/tc/05_026ad_JkRWCzpysJH9KbksCc2138Lu/b177ba5c.webp?s=f107feb06ea810a6fd987ec3a43d8193cd5e307a",
+    "beh_id": "2026-12-12T11:02:41.973Z",
+    "hodnoceno": "2026-12-12T11:06:01.540Z"
   }
 ]
