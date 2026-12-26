@@ -1,3 +1,11 @@
+upozornit:Majesty;https://www.vinted.cz/catalog?search_text=Majesty&search_id=8045096142&catalog[]=4881&time=1798297917
+upozornit:Memoarrr;https://www.vinted.cz/catalog?search_text=Memoarrr&search_id=8045024879&brand_ids[]=4788384&time=1798297842&status_ids[]=6&status_ids[]=1&status_ids[]=2
+upozornit:Frogs;https://www.vinted.cz/catalog?search_text=Frogs&search_id=8044936595&brand_ids[]=317916&time=1798297686
+upozornit:Kroniky Avelu;https://www.vinted.cz/catalog?search_text=Kroniky%20Avelu&search_id=8042840679&brand_ids[]=41753&brand_ids[]=289720&time=1798294688&status_ids[]=6&status_ids[]=1&status_ids[]=2&catalog[]=4881
+upozornit:Dorfromantik;https://www.vinted.cz/catalog?search_text=Dorfromantik&search_id=8042529879&catalog[]=4881&time=1798294332&status_ids[]=6&status_ids[]=1&status_ids[]=2&brand_ids[]=730430&brand_ids[]=1878271
+upozornit:Detektiv kočička;https://www.vinted.cz/catalog?search_text=Detektiv%20ko%C4%8Di%C4%8Dka&search_id=8042271963&brand_ids[]=294821&brand_ids[]=854659&time=1798293887&status_ids[]=6&status_ids[]=1&status_ids[]=2&catalog[]=4824
+upozornit:Kulišák;https://www.vinted.cz/catalog?search_text=Kuli%C5%A1%C3%A1k&search_id=8042188492&brand_ids[]=4788384&time=1798293703&status_ids[]=6&status_ids[]=1&status_ids[]=2&catalog[]=4824
+upozornit:Ubungo;https://www.vinted.cz/catalog?search_text=Ubongo&brand_ids[]=598581&status_ids[]=1&status_ids[]=2&status_ids[]=6&search_id=7831039373&order=newest_first&new_since=2026-12-22T12%3A13%3A07Z&search_type=saved
 upozornit:Karty mrtvého muže;https://www.vinted.cz/catalog?search_text=Karty%20mrtv%C3%A9ho%20mu%C5%BEe&search_id=7714858726&brand_ids[]=4788384&time=1797498956&status_ids[]=6&status_ids[]=1&status_ids[]=2
 upozornit:Magic School;https://www.vinted.cz/catalog?search_text=Magic%20school&search_id=7714728172&brand_ids[]=287254&time=1797498562&search_by_image_id=
 upozornit:Bandido;https://www.vinted.cz/catalog?search_text=Bandido&search_id=7713819593&brand_ids[]=361514&time=1797495986
